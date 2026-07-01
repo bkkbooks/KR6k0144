@@ -1,0 +1,44 @@
+canonical_identifier: bkk:krp/KR6k0144/v1
+canonical_location: https://kanripo.org/bkk/KR6k0144/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 四分律含注戒本疏發揮記
+  identifiers:
+    alt_id:
+    - X39n0712
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X39/X39n0712.xml
+    old_id: X39n0712
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0144_000.yaml, hash: 'sha256:94cafeb30eb5230b5e2ae8c74cf97ca9483b53d4ecde43253ea6d5254507e54a'}
+  - {seq: 3, filename: KR6k0144_003.yaml, hash: 'sha256:93d9c973c544adef4d18e1cd99700272fc654d36ff4889d24be7622c05e18204'}
+  markers:
+  - {seq: 3, role: markers, filename: assets/KR6k0144_003.markers.yaml, hash: 'sha256:7c627cb97789525923976397f1dbb2af6fee2baad3f856fa11c37c53a2a38275'}
+table_of_contents:
+- ref:
+    seq: 3
+    marker_id: KR6k0144_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 22647
+  label: '四分律含註戒本疏發揮記卷第三
+
+    起置名不同終正配初篇'
+  type: juan
+  level: 1
+hash: sha256:a19e6c001eea19595b99dc7af3a0232f0421d8a8a3a8b497b9d1e4c5a4b14edd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
