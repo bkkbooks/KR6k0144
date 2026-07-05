@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0144_000.yaml, hash: 'sha256:94cafeb30eb5230b5e2ae8c74cf97ca9483b53d4ecde43253ea6d5254507e54a'}
-  - {seq: 3, filename: KR6k0144_003.yaml, hash: 'sha256:93d9c973c544adef4d18e1cd99700272fc654d36ff4889d24be7622c05e18204'}
+  - {seq: 3, filename: KR6k0144_003.yaml, hash: 'sha256:9ec17d3cf12f8d776e66e6185f20a5499c0d7d76b2240a03ccdc78f5615bd7a4'}
   markers:
-  - {seq: 3, role: markers, filename: assets/KR6k0144_003.markers.yaml, hash: 'sha256:7c627cb97789525923976397f1dbb2af6fee2baad3f856fa11c37c53a2a38275'}
+  - {seq: 0, role: markers, filename: assets/KR6k0144_000.markers.yaml, hash: 'sha256:e2a6a071264673d19946095280439ebe4eb76f31d8c689d96a26171c1bb1990d'}
+  - {seq: 3, role: markers, filename: assets/KR6k0144_003.markers.yaml, hash: 'sha256:7cb8ec75eca5755b2e41e4f6054937f27ccf65126ccf6ae5b8a9106ee389ed96'}
 table_of_contents:
 - ref:
     seq: 3
@@ -38,7 +39,4 @@ table_of_contents:
     起置名不同終正配初篇'
   type: juan
   level: 1
-hash: sha256:a19e6c001eea19595b99dc7af3a0232f0421d8a8a3a8b497b9d1e4c5a4b14edd
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:819b76a507db87dd3d53fffac43839b78e3cc32636b84cf910e0023713d2c728
