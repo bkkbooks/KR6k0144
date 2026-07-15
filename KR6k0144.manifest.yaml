@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0144/v1
 canonical_location: https://kanripo.org/bkk/KR6k0144/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 四分律含注戒本疏發揮記
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0144_000.yaml, hash: 'sha256:94cafeb30eb5230b5e2ae8c74cf97ca9483b53d4ecde43253ea6d5254507e54a'}
-  - {seq: 3, filename: KR6k0144_003.yaml, hash: 'sha256:9ec17d3cf12f8d776e66e6185f20a5499c0d7d76b2240a03ccdc78f5615bd7a4'}
+  - {seq: 3, filename: KR6k0144_003.yaml, hash: 'sha256:280856c3548275051a0d81aac4981381a640fefd0c54a6d379bb8eadf7db25e9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0144_000.markers.yaml, hash: 'sha256:e2a6a071264673d19946095280439ebe4eb76f31d8c689d96a26171c1bb1990d'}
-  - {seq: 3, role: markers, filename: assets/KR6k0144_003.markers.yaml, hash: 'sha256:7cb8ec75eca5755b2e41e4f6054937f27ccf65126ccf6ae5b8a9106ee389ed96'}
+  - {seq: 3, role: markers, filename: assets/KR6k0144_003.markers.yaml, hash: 'sha256:652addf6fcb626a7f7523697e5b1a510203a89f92f1b23d985a73443d58a794a'}
 table_of_contents:
 - ref:
     seq: 3
@@ -39,4 +39,7 @@ table_of_contents:
     起置名不同終正配初篇'
   type: juan
   level: 1
-hash: sha256:819b76a507db87dd3d53fffac43839b78e3cc32636b84cf910e0023713d2c728
+hash: sha256:c2fafc9df55ff0839d65193cb3b023932996345d29de740fba0eca41c48bf2b3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
